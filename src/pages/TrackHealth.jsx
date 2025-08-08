@@ -24,7 +24,7 @@ const TrackHealth = () => {
 
     try {
       await axios.post(
-        'http://localhost:5000/api/health',
+        'https://health-tracker-backend-0zih.onrender.com/api/health',
         form,
         { headers: { Authorization: `Bearer ${token}` } }
       );

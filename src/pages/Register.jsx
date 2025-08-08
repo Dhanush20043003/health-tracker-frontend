@@ -20,7 +20,7 @@ const Register = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const res = await axios.post('http://localhost:5000/api/auth/register', form);
+      const res = await axios.post('https://health-tracker-backend-0zih.onrender.com/api/auth/register', form);
       const { token, user } = res.data;
 
       // ✅ Save token to localStorage

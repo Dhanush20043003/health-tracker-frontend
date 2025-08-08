@@ -22,7 +22,7 @@ const HealthStats = () => {
     const fetchData = async () => {
       const token = localStorage.getItem('token');
       try {
-        const res = await axios.get('http://localhost:5000/api/health', {
+        const res = await axios.get('https://health-tracker-backend-0zih.onrender.com/api/health', {
           headers: { Authorization: `Bearer ${token}` }
         });
         setEntries(res.data.reverse()); // oldest to newest
